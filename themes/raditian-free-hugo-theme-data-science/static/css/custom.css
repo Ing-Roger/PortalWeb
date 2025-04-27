@@ -1,0 +1,10 @@
+/* You can customize theme styles here */
+/* Estilos personalizados para PortalWeb */
+
+.site-logo a {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: #000000; /* Negro clásico */
+}
