@@ -1,0 +1,113 @@
+<<<<<<< HEAD
+baseURL: /
+languageCode: en-us
+theme: raditian-free-hugo-theme-data-science
+
+params:
+  footer:
+    copyright: © Roger Rocha. Todos los derechos reservados.
+    site_logo:
+      _2x: img/general/roger_rocha_logo.png
+      alt: Diseño & Código - Roger Rocha
+      x: img/general/roger_rocha_logo.png
+  googleAnalyticsID: ''
+  logo:
+    text1: ING
+    text2: ROCHA
+  plugins:
+    css:
+      - URL: https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap
+      - URL: css/main.css
+      - URL: css/rad-icons.css
+      - URL: css/custom.css
+    js:
+      - URL: js/rad-animations.js
+      - URL: js/sticky-header.js
+      - URL: js/library/fontfaceobserver.js
+  sections:
+    - showcase
+    - about
+    - client-and-work
+    - experience
+    - education
+    - contact
+    - newsletter
+
+menu:
+  footer:
+    - URL: '#about'
+      name: Sobre mí
+      weight: 2
+    - URL: '#portfolio'
+      name: Portafolio
+      weight: 3
+    - URL: '#contact'
+      name: Contacto
+      weight: 4
+  header:
+    - URL: '#about'
+      name: Sobre mí
+      weight: 2
+    - URL: '#portfolio'
+      name: Portafolio
+      weight: 3
+    - URL: '#contact'
+      name: Contacto
+      weight: 4
+=======
+baseURL: /
+languageCode: en-us
+theme: raditian-free-hugo-theme-data-science
+
+params:
+  footer:
+    copyright: © Roger Rocha. Todos los derechos reservados.
+    site_logo:
+      _2x: img/general/roger_rocha_logo.png
+      alt: Diseño & Código - Roger Rocha
+      x: img/general/roger_rocha_logo.png
+  googleAnalyticsID: ''
+  logo:
+    text1: ING
+    text2: ROCHA
+  plugins:
+    css:
+      - URL: https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap
+      - URL: css/main.css
+      - URL: css/rad-icons.css
+      - URL: css/custom.css
+    js:
+      - URL: js/rad-animations.js
+      - URL: js/sticky-header.js
+      - URL: js/library/fontfaceobserver.js
+  sections:
+    - showcase
+    - about
+    - client-and-work
+    - experience
+    - education
+    - contact
+    - newsletter
+
+menu:
+  footer:
+    - URL: '#about'
+      name: Sobre mí
+      weight: 2
+    - URL: '#portfolio'
+      name: Portafolio
+      weight: 3
+    - URL: '#contact'
+      name: Contacto
+      weight: 4
+  header:
+    - URL: '#about'
+      name: Sobre mí
+      weight: 2
+    - URL: '#portfolio'
+      name: Portafolio
+      weight: 3
+    - URL: '#contact'
+      name: Contacto
+      weight: 4
+>>>>>>> cbcaa9edd119e23fee5ad1a900c212a41d8ac178

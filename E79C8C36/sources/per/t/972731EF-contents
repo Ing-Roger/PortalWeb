@@ -1,0 +1,162 @@
+head:
+  title: "Roger Rocha - Portafolio de Ingeniería Electrónica"
+
+# showcase
+showcase:
+  enable: true
+  title: "Hola, soy Roger Rocha."
+  subtitle: "Ingeniero Electrónico"
+  description: "Dedicado a seguir aprendiendo e innovar. Apasionado por la tecnología, los sistemas de control y las soluciones innovadoras."
+  image:
+    x: "img/showcase/ing_roger_rocha_logo.png"
+    _2x: "img/showcase/ing_roger_rocha_logo.png"
+  imageMobile:
+    x: "img/showcase/ing_roger_rocha_logo.png"
+    _2x: "img/showcase/ing_roger_rocha_logo.png"
+
+  button:
+    icon: "icon-mail-fill"
+    btnText: "Contáctame"
+    URL: "mailto:rogerrochap@gmail.com"
+
+  socialLinks:
+    - icon: "facebook"
+      URL: "https://www.facebook.com/profile.php?id=61550842997409"
+
+    - icon: "github"
+      URL: "https://github.com/Ing-Roger"
+
+# about
+about:
+  enable: true
+  title: "¿Quién soy?"
+  content: 
+    <p class="lead">
+    <strong>Un apasionado de la innovación y la electrónica.</strong> Soy ingeniero electrónico, con interés en sistemas de control, instrumentación biomédica y tecnologías de visión artificial.
+    </p>
+    <p class="lead">
+    <strong>Mi objetivo</strong> es desarrollar soluciones que impacten positivamente en la sociedad, combinando aprendizaje continuo con creatividad tecnológica.
+    </p>
+  button:
+    icon: "icon-smile-fill"
+    btnText: "Sobre mí"
+    URL: "https://www.facebook.com/profile.php?id=61550842997409"
+  image:
+    x: "img/general/foto.png"
+    _2x: "img/general/foto.png"
+
+# experience
+experience:
+  enable: true
+  title: "Experiencia"
+  description: "Experiencia en desarrollo de proyectos electrónicos, sistemas de control y adquisición de señales biomédicas."
+  button:
+    icon: "icon-linkedin-fill"
+    btnText: "Ver Perfil"
+    URL: "https://github.com/Ing-Roger"
+  button2:
+    icon: "icon-profile-fill"
+    btnText: "Descargar CV"
+    URL: "#"
+
+  items:
+    - title: "Desarrollador de Controlador PID"
+      company: "Proyecto Universitario"
+      duration: "2023"
+
+    - title: "Diseñador de Electrocardiograma (ECG)"
+      company: "Proyecto Académico"
+      duration: "2024"
+
+    - title: "Desarrollador de Visor de Venas con PTT"
+      company: "Proyecto de Innovación"
+      duration: "2024"
+
+# education
+education:
+  enable: true
+  title: "Educación"
+  items:
+    - university: "Universidad del Magdalena"
+      year: ""
+      degree: "Ingeniería Electrónica"
+
+# Client & Work
+client_and_work:
+  title: "Portafolio"
+  enable: true
+  
+  enable_clients: false
+  clients: []
+
+  works:
+    - title: "Controlador PID para Motor DC"
+      description: "Implementación de un controlador PID en Arduino para regular y estabilizar la velocidad de un motor de corriente directa."
+      button:
+        icon: "icon-arrow-right"
+        btnText: "Ver Proyecto"
+        URL: "#"
+      image:
+        x: "img/general/motor.jpg"
+        _2x: "img/general/motor.jpg"
+      is_even: true
+
+    - title: "Diseño de Electrocardiograma (ECG)"
+      description: "Desarrollo de un prototipo para adquisición de señales cardíacas usando sensores biomédicos básicos."
+      button:
+        icon: "icon-arrow-right"
+        btnText: "Ver Proyecto"
+        URL: "#"
+      image:
+        x: "img/works/ecg_project.png"
+        _2x: "img/works/ecg_project.png"
+      is_even: false
+
+    - title: "Visor de Venas mediante PTT"
+      description: "Desarrollo de un dispositivo portátil usando fotopletismografía para la visualización de venas humanas en tiempo real."
+      button:
+        icon: "icon-arrow-right"
+        btnText: "Ver Proyecto"
+        URL: "#"
+      image:
+        x: "img/works/vein_project.png"
+        _2x: "img/works/vein_project.png"
+      is_even: true
+
+# testimonial
+testimonial:
+  enable: false
+  title: "Testimonios"
+  items: []
+
+# contact
+contact:
+  enable: true
+  title: "Contáctame"
+    
+  image:
+    x: "img/general/final.jpg"
+    _2x: "img/general/final.jpg"
+    
+  button:
+    icon: "icon-mail-fill"
+    btnText: "Enviar Mensaje"
+    btnAction: 'mailto:rogerrochap@gmail.com'
+    
+  phone:
+    title: "Número de Teléfono"
+    number: "+57 3107461909"
+  email:
+    title: "Correo Electrónico"
+    email: '<a href="mailto:rogerrochap@gmail.com">rogerrochap@gmail.com</a>'
+  address:
+    title: "Dirección"
+    address: "--"
+
+# newsletter
+newsletter:
+  enable: false
+  title: "Suscripción al boletín"
+  success_message: "¡Suscripción exitosa!"
+  error_message: "Error al suscribirse."
+  note: "Nunca compartiremos tu correo con nadie más."
